@@ -1,0 +1,8 @@
+{
+  "name": "Pagina separada UltraTalks",
+  "description": "Portal editorial de conteúdo especializado, análises e notícias sobre o ecossistema de meios de pagamento, fintechs e mercado financeiro no Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
